@@ -1,0 +1,21 @@
+# Environnements et caches Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Archives et fichiers locaux
+archives/
+*.zip
+*.log
+.freebuff/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Configuration priv?e
+.env
+.env.*
+.streamlit/secrets.toml
